@@ -1,0 +1,18 @@
+# 注意：不能直接 pip install torch —— Windows 上默认 PyPI 源给的是 CPU-only 构建。
+# 必须从 PyTorch 的 CUDA 索引装：
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# 其余依赖普通安装即可：
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+pandas>=2.2
+matplotlib>=3.9
+h5py>=3.11
+tqdm>=4.66
+mne>=1.0
+wfdb>=4.0       # 读 PhysioNet Challenge 2018（.hea/.mat/.arousal，WFDB 格式）
+edfio>=0.4      # 读 UCDDB 的 .rec（EDF 内容但非 .edf 后缀，MNE 会拒绝）
+pymupdf>=1.24   # PDF 页面渲染与视觉自检
+markdown>=3.6   # Markdown -> HTML 报告转换
+certifi>=2024.0 # ISRUC HTTPS 下载证书链
+pytest>=8.0     # 自动化回归测试套件

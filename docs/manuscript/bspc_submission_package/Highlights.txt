@@ -1,0 +1,5 @@
+- Multimodal PSG value reverses across task axis, timescale, and domain-shift regime.
+- EEG staging and apnea detection occupy orthogonal private subspaces across cohorts.
+- Cross-modal synchrony can beat surrogates yet remain 100% redundant for full-PSG AHI.
+- Validation-only pruning cuts 48.8% of coupling features and improves external AHI.
+- Strict OLS controls resolve an airflow-to-frontal-delta-to-alpha event cascade.

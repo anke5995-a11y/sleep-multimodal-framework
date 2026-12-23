@@ -1,0 +1,30 @@
+# Cover Letter
+
+**Date:** December 2026  
+**To:** Editor-in-Chief, *Biomedical Signal Processing and Control* (Elsevier)
+
+**Subject:** Full Paper Submission — *"Task-Axis and Timescale-Aware Multimodal Signal Analysis Framework: Disentangling Association, Redundancy, and Event-Locked Neural Cascades in Human Sleep"*
+
+Dear Editor-in-Chief,
+
+I am pleased to submit my original Full Paper entitled **"Task-Axis and Timescale-Aware Multimodal Signal Analysis Framework: Disentangling Association, Redundancy, and Event-Locked Neural Cascades in Human Sleep"** for consideration for publication in *Biomedical Signal Processing and Control*.
+
+Multimodal polysomnography (PSG) pipelines increasingly fuse electroencephalography (EEG), electrocardiography (ECG), and respiratory waveforms into shared latent spaces under the assumption that integrating strongly coupled physiological systems universally improves clinical prediction. Yet empirical fusion gains vary sharply across tasks, temporal resolutions, and hospital hardware, while peri-event micro-scale EEG dynamics during apnea termination remain confounded by electrooculography (EOG), electromyography (EMG), movement-drift, and scorer-offset artifacts. Directly addressing the core aims and scope of *Biomedical Signal Processing and Control* in multimodal/multiscale physiological signal analysis, rigorous artifact control, cross-site generalization, and clinically deployable monitoring systems, this work evaluates **three independent human PSG cohorts totaling $N=1,119$ overnight recordings** (PhysioNet/CinC Challenge 2018 $n=994$, ISRUC-Sleep Cohort I $n=100$, and UCDDB $n=25$) with the subject strictly enforced as the independent statistical unit.
+
+This study makes four primary methodological and clinical signal-processing contributions:
+
+1. **Orthogonal Subspace Double Dissociation and Cross-Cohort Shift Auditing:** Regularized canonical correlation analysis ($k\in\{8,16,32\}$) shows that 99.5% of EEG sleep-staging accuracy resides in the respiration-orthogonal EEG-private subspace, whereas respiratory event detection and apnea-hypopnea index (AHI) estimation reside in the respiration-private subspace. Across cohorts, penultimate Wasserstein-1 ($W_1$) shift is lowest for single-lead EEG ($0.216$) and $2.2\times$ higher for thoracic effort belts ($0.469$), directly explaining zero-shot belt collapse.
+2. **Decoupling Physiological Association from Unique Predictive Information:** Cross-validated Minimum-Mutual-Information Partial Information Decomposition (MMI-PID) demonstrates that auxiliary respiration and 1 Hz coupling are 100% redundant in calibrated in-domain staging and full-PSG overnight AHI estimation—even though standalone 1 Hz coupling beats 20/20 circular surrogates on UCDDB ($p_{\text{emp}}=0.048$)—yet respiration flips to positive unique ($+0.030$ bits) and synergistic ($+0.015$ bits) information in 30 s event detection. Hyperparameter-matched retraining on $>1$ Hz high-pass EEG and zero-EDR pure-RR ECG rules out sub-1 Hz respiratory drift leakage while isolating ECG's morphological EDR contribution, and causal trailing 10 min normalization confirms online deployability.
+3. **Zero-Leakage Validation-Only Equivalence Routing and Exact LOSO Stability:** Gating auxiliary sensors strictly on the frozen Challenge 2018 validation split ($n=99$) prunes 48.8% of full-PSG coupling features while improving both CinC ($+0.026$) and UCDDB ($+0.029$, 25/25 LOSO folds) generalization, while adaptively retaining coupling when airflow is absent. Under severe $-13.6$ pt cross-site EEG degradation on ISRUC ($n=100$), respiration reverses into a protective transfer buffer across all 100 LOSO folds ($+1.41$ pts), whereas ECG amplifies hardware shift ($-1.78$ pts).
+4. **Artifact-Controlled Single-Event Three-Stage Neural Cascade:** Full-night continuous OLS EOG/EMG orthogonalization ($\max|r|<4\times 10^{-12}$), cleanest-50% event rejection, low-frequency cutoff sweeps (showing 0.1–0.45 Hz drift has zero lead while 1.0–4.0 / 1.5–4.0 Hz slow waves monotonically widen lead), six-region cortical topography (frontal$-$occipital $+0.31$ dB, $p=3.4\times 10^{-12}$), constant/jitter anchor stress tests, within-night trial shuffling, and objective airflow-recovery re-anchoring resolve a reproducible within-event sequence across both cohorts: **airflow recovery ($0$ s) $\to$ frontal slow wave ($+0.7$ to $+1.1$ s) $\to$ cortical $\alpha$ surge ($+3.0$ to $+3.5$ s)** ($72.7\%$–$76.6\%$ dual-responder consistency).
+
+I confirm that this manuscript is original, has not been published previously, and is not under consideration for publication elsewhere. All analyses exclusively use publicly archived, de-identified human PSG cohorts, and I declare no known competing financial interests or personal relationships that could have appeared to influence this work. All analysis scripts, evaluation code, and automated verification tests are publicly available at https://github.com/anke5995-a11y/sleep-multimodal-framework. Under *Biomedical Signal Processing and Control*'s *Your Paper Your Way* policy, I submit a complete single-file manuscript together with standalone Highlights, Graphical Abstract, and flat-directory LaTeX source files ready for editorial processing.
+
+Thank you for your time and consideration.
+
+Sincerely,
+
+**Haoxin Wang**  
+*School of Computer Science and Technology, Hangzhou Dianzi University*  
+*Hangzhou, Zhejiang 310018, China*  
+Email: anke5995@outlook.com

@@ -1,0 +1,202 @@
+\begin{thebibliography}{10}
+
+\bibitem{thomas2005}
+Robert~J. Thomas, Joseph~E. Mietus, Chung-Kang Peng, and Ary~L. Goldberger.
+\newblock An electrocardiogram-based technique to assess cardiopulmonary
+  coupling during sleep.
+\newblock {\em Sleep}, 28(9):1151--1161, 2005.
+
+\bibitem{zelano2016nasal}
+Christina Zelano, Heidi Jiang, Guangyu Zhou, Nikita Arora, Stephan Schuele,
+  Joshua Rosenow, and Jay~A. Gottfried.
+\newblock Nasal respiration entrains human limbic oscillations and modulates
+  cognitive function.
+\newblock {\em Journal of Neuroscience}, 36(49):12448--12467, 2016.
+
+\bibitem{kluger2021respiration}
+Daniel~S. Kluger and Joachim Gross.
+\newblock Respiration modulates oscillatory neural network activity at rest.
+\newblock {\em PLoS Biology}, 19(11):e3001457, 2021.
+
+\bibitem{heck2017breathing}
+Detlef~H. Heck, Samuel~S. McAfee, Yu~Liu, Abbas Babajani-Feremi, Roozbeh
+  Rezaie, Walter~J. Freeman, James~W. Wheless, Andrew~C. Papanicolaou,
+  Mikl{\'o}s Ruszink{\'o}, Yury Sokolov, and Robert Kozma.
+\newblock Breathing as a fundamental rhythm of brain function.
+\newblock {\em Frontiers in Neural Circuits}, 10:115, 2017.
+
+\bibitem{supratak2017deepsleepnet}
+Akara Supratak, Hao Dong, Chao Wu, and Yike Guo.
+\newblock {DeepSleepNet}: A model for automatic sleep stage scoring based on
+  raw single-channel {EEG}.
+\newblock {\em IEEE Transactions on Neural Systems and Rehabilitation
+  Engineering}, 25(11):1998--2008, 2017.
+
+\bibitem{phan2022sleeptransformer}
+Huy Phan, Kaare Mikkelsen, Oliver~Y. Ch{\'e}n, Philipp Koch, Alfred Mertins,
+  and Maarten De~Vos.
+\newblock {SleepTransformer}: Automatic sleep staging with interpretability and
+  uncertainty quantification.
+\newblock {\em IEEE Transactions on Biomedical Engineering}, 69(8):2456--2467,
+  2022.
+
+\bibitem{perslev2021usleep}
+Mathias Perslev, Sune Darkner, Lykke Kempfner, Miki Nikolic, Poul~J{\o}rgen
+  Jennum, and Christian Igel.
+\newblock {U-Sleep}: Resilient high-frequency sleep staging.
+\newblock {\em npj Digital Medicine}, 4(1):72, 2021.
+
+\bibitem{sleepfm2024}
+Rahul Thapa, Bryan He, Magnus~Ruud Kjaer, Hyatt Moore, Gauri Ganjoo, Emmanuel
+  Mignot, and James Zou.
+\newblock {SleepFM}: Multi-modal representation learning for sleep across brain
+  activity, {ECG} and respiratory signals.
+\newblock In {\em Proceedings of the 41st International Conference on Machine
+  Learning (ICML)}, volume 235 of {\em PMLR}, pages 48019--48037, 2024.
+
+\bibitem{sleepfmclinical2026}
+Rahul Thapa, Magnus~Ruud Kjaer, Bryan He, Ian Covert, Hyatt~E. Moore, IV, Umaer
+  Hanif, Gauri Ganjoo, M.~Brandon Westover, Poul Jennum, Andreas Brink-Kjaer,
+  Emmanuel Mignot, and James Zou.
+\newblock A multimodal sleep foundation model for disease prediction.
+\newblock {\em Nature Medicine}, 32:752--762, 2026.
+
+\bibitem{wang2026lria}
+Z.~Wang, C.~Yin, A.~Cheng, X.~Chen, M.~Cheng, L.~An, H.~Wang, H.~Sun, L.~Ding,
+  S.~Mihaicuta, L.~Udrescu, D.~Gozal, F.~del Campo, F.~Vaquerizo-Villar,
+  R.~Hornero, J.~Hedner, W.~Randerath, D.~M. Mannino, S.~Nazarian, M.~Udrescu,
+  and P.~Bogdan.
+\newblock Long-range interdependencies aware signal analysis for rapid and
+  accurate obstructive sleep apnea prediction.
+\newblock {\em Nature Communications}, 17:11024, 2026.
+
+\bibitem{aasm2017}
+Richard~B. Berry, Rita Brooks, Charlene Gamaldo, Susan~M. Harding, Robin~M.
+  Lloyd, Stuart~F. Quan, Matthew~T. Troester, and Bradley~V. Vaughn.
+\newblock {AASM} scoring manual updates for 2017 (version 2.4).
+\newblock {\em Journal of Clinical Sleep Medicine}, 13(5):665--666, 2017.
+
+\bibitem{younes2004arousal}
+Magdy Younes.
+\newblock Role of arousals in the pathogenesis of obstructive sleep apnea.
+\newblock {\em American Journal of Respiratory and Critical Care Medicine},
+  169(5):623--633, 2004.
+
+\bibitem{eckert2014arousal}
+Danny~J. Eckert and Magdy~K. Younes.
+\newblock Arousal from sleep: implications for obstructive sleep apnea
+  pathogenesis and treatment.
+\newblock {\em Journal of Applied Physiology}, 116(3):302--313, 2014.
+
+\bibitem{challenge2018}
+Mohammad~M. Ghassemi, Benjamin~E. Moody, Li-wei~H. Lehman, Christopher Song,
+  Qiao Li, Haoqi Sun, Roger~G. Mark, M.~Brandon Westover, and Gari~D. Clifford.
+\newblock You snooze, you win: The {PhysioNet/Computing in Cardiology Challenge
+  2018}.
+\newblock In {\em Computing in Cardiology}, volume~45, pages 1--4, 2018.
+
+\bibitem{khalighi2016isruc}
+Sirvan Khalighi, Teresa Sousa, Jos{\'e}~Moutinho Santos, and Urbano Nunes.
+\newblock {ISRUC-Sleep}: A comprehensive public dataset for sleep researchers.
+\newblock {\em Computer Methods and Programs in Biomedicine}, 124:180--192,
+  2016.
+
+\bibitem{ucddb}
+{St. Vincent's University Hospital / University College Dublin}.
+\newblock {St. Vincent's University Hospital / University College Dublin Sleep
+  Apnea Database (UCDDB)}.
+\newblock PhysioNet, 2011.
+
+\bibitem{physionet2000}
+Ary~L. Goldberger, Lu{\'i}s A.~N. Amaral, Leon Glass, Jeffrey~M. Hausdorff,
+  Plamen~Ch. Ivanov, Roger~G. Mark, Joseph~E. Mietus, George~B. Moody,
+  Chung-Kang Peng, and H.~Eugene Stanley.
+\newblock {PhysioBank, PhysioToolkit, and PhysioNet}: Components of a new
+  research resource for complex physiologic signals.
+\newblock {\em Circulation}, 101(23):e215--e220, 2000.
+
+\bibitem{peng1995dfa}
+C.-K. Peng, Shlomo Havlin, H.~Eugene Stanley, and Ary~L. Goldberger.
+\newblock Quantification of scaling exponents and crossover phenomena in
+  nonstationary heartbeat time series.
+\newblock {\em Chaos}, 5(1):82--87, 1995.
+
+\bibitem{podobnik2008dcca}
+Boris Podobnik and H.~Eugene Stanley.
+\newblock Detrended cross-correlation analysis: A new method for analyzing two
+  nonstationary time series.
+\newblock {\em Physical Review Letters}, 100(8):084102, 2008.
+
+\bibitem{zebende2011dcca}
+G.~F. Zebende.
+\newblock {DCCA} cross-correlation coefficient: Quantifying level of
+  cross-correlation.
+\newblock {\em Physica A: Statistical Mechanics and its Applications},
+  390(4):614--618, 2011.
+
+\bibitem{canolty2006}
+Ryan~T. Canolty, Erik Edwards, Sarang~S. Dalal, Maryam Soltani, Srikantan~S.
+  Nagarajan, Heidi~E. Kirsch, Mitchel~S. Berger, Nicholas~M. Barbaro, and
+  Robert~T. Knight.
+\newblock High gamma power is phase-locked to theta oscillations in human
+  neocortex.
+\newblock {\em Science}, 313(5793):1626--1628, 2006.
+
+\bibitem{tort2010}
+Adriano B.~L. Tort, Robert Komorowski, Howard Eichenbaum, and Nancy Kopell.
+\newblock Measuring phase-amplitude coupling between neuronal oscillations of
+  different frequencies.
+\newblock {\em Journal of Neurophysiology}, 104(2):1195--1210, 2010.
+
+\bibitem{williams2010pid}
+Paul~L. Williams and Randall~D. Beer.
+\newblock Nonnegative decomposition of multivariate information.
+\newblock {\em arXiv preprint arXiv:1004.2515}, 2010.
+
+\bibitem{barrett2015mmi}
+Adam~B. Barrett.
+\newblock Exploration of synergistic and redundant information sharing in
+  static and dynamical {Gaussian} systems.
+\newblock {\em Physical Review E}, 91(5):052802, 2015.
+
+\bibitem{liang2023pid}
+Paul~Pu Liang, Yun Cheng, Xiang Fan, Chun~Kai Ling, Suzanne Nie, Richard Chen,
+  Zihao Deng, Nicholas Allen, Randy Auerbach, Faisal Mahmood, Ruslan
+  Salakhutdinov, and Louis-Philippe Morency.
+\newblock Quantifying \& modeling multimodal interactions: An information
+  decomposition framework.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  volume~36, pages 27351--27393, 2023.
+
+\bibitem{moody1985edr}
+George~B. Moody, Roger~G. Mark, Andrea Zoccola, and Sara Mantero.
+\newblock Derivation of respiratory signals from multi-lead {ECGs}.
+\newblock In {\em Computers in Cardiology}, volume~12, pages 113--116, 1985.
+
+\bibitem{guilleminault1984cvhr}
+Christian Guilleminault, Stuart Connolly, Roger Winkle, Kenneth Melvin, and Ara
+  Tilkian.
+\newblock Cyclical variation of the heart rate in sleep apnoea syndrome:
+  Mechanisms, and usefulness of 24\,h electrocardiography as a screening
+  technique.
+\newblock {\em The Lancet}, 323(8369):126--131, 1984.
+
+\bibitem{lakens2017tost}
+Dani{\"e}l Lakens.
+\newblock Equivalence tests: A practical primer for $t$ tests, correlations,
+  and meta-analyses.
+\newblock {\em Social Psychological and Personality Science}, 8(4):355--362,
+  2017.
+
+\bibitem{rouder2009bf}
+Jeffrey~N. Rouder, Paul~L. Speckman, Dongchu Sun, Richard~D. Morey, and
+  Geoffrey Iverson.
+\newblock Bayesian $t$ tests for accepting and rejecting the null hypothesis.
+\newblock {\em Psychonomic Bulletin \& Review}, 16(2):225--237, 2009.
+
+\bibitem{massimini2004slowwave}
+Marcello Massimini, Reto Huber, Fabio Ferrarelli, Sean Hill, and Giulio Tononi.
+\newblock The sleep slow oscillation as a traveling wave.
+\newblock {\em Journal of Neuroscience}, 24(31):6862--6870, 2004.
+
+\end{thebibliography}
